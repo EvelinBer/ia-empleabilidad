@@ -1,0 +1,41 @@
+Desarrollador Java WebFlux (Back-end)
+
+Ubicación: Medellín, Antioquia, Colombia (modalidad presencial)
+Compañía: Amaris Consulting
+
+Sobre la empresa:
+Amaris Consulting es una empresa independiente de consultoría tecnológica y de ingeniería,
+con presencia internacional y más de 110 nacionalidades representadas en sus equipos.
+Acompaña a clientes en proyectos de alto impacto, combinando innovación, excelencia
+técnica y un fuerte enfoque en el desarrollo de sus consultores.
+
+Descripción del puesto:
+Buscamos un/a Desarrollador/a Back-end con experiencia en Java, Spring Boot y WebFlux
+para incorporarse a equipos tecnológicos y participar en proyectos desafiantes dentro
+de entornos dinámicos e innovadores. La persona contribuirá al diseño y desarrollo de
+soluciones backend robustas, escalables y orientadas al rendimiento, trabajando en
+estrecha colaboración con equipos multidisciplinarios.
+
+Responsabilidades:
+- Diseñar, desarrollar y mantener aplicaciones backend utilizando Java y Spring Boot.
+- Implementar arquitecturas reactivas basadas en Spring WebFlux.
+- Participar en el análisis técnico y la definición de soluciones alineadas con los
+  requisitos del proyecto.
+- Garantizar la calidad del código mediante buenas prácticas, pruebas y revisiones.
+- Colaborar con otros equipos técnicos para asegurar la correcta integración de sistemas.
+
+Requisitos:
+- Experiencia de 4 a 6 años como desarrollador/a back-end.
+- Dominio de Java y Spring Boot, con experiencia práctica en WebFlux.
+- Sólidos conocimientos en el desarrollo de APIs y servicios backend.
+- Capacidad para trabajar de forma autónoma y en equipo.
+- Español nativo (requisito indispensable).
+- Conocimientos adicionales en otras tecnologías backend serán valorados positivamente.
+
+Tecnologías requeridas:
+- Java
+- Spring Boot
+- Spring WebFlux (programación reactiva)
+- APIs REST
+- Arquitectura backend escalable
+- Buenas prácticas de desarrollo y pruebas

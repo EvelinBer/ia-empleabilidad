@@ -62,7 +62,62 @@ def parse_arguments() -> argparse.Namespace:
         default="templates/cv_template.html",
         help="Ruta a la plantilla HTML Jinja2 (por defecto: templates/cv_template.html)."
     )
+    # ── Features nuevas del taller ──────────────────────────────────────
+    parser.add_argument(
+        "--mock-interview",
+        action="store_true",
+        help="Ejecutar el simulador interactivo de entrevista técnica (Feature 1)."
+    )
+    parser.add_argument(
+        "--robustness",
+        action="store_true",
+        help="Ejecutar el juez de alucinaciones sobre el CV generado (Feature 2)."
+    )
+    parser.add_argument(
+        "--cv",
+        default=None,
+        help="Ruta al CV generado para auditar con --robustness (opcional)."
+    )
+    # ────────────────────────────────────────────────────────────────────
     return parser.parse_args()
+
+def run_mock_interview(job_path: str, profile_path: str) -> None:
+    """
+    Ejecuta el simulador interactivo de entrevista técnica.
+
+    Args:
+        job_path: Ruta al archivo TXT de la descripción del trabajo.
+        profile_path: Ruta al YAML del perfil del estudiante.
+    """
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "services"))
+    from services.mock_interview import MockInterviewService
+
+    service = MockInterviewService()
+    session = service.run_interactive(
+        profile_path=profile_path,
+        jd_path=job_path,
+    )
+    service.export_transcript(session, output_path="output/interview_transcript.md")
+
+def run_robustness(job_path: str, profile_path: str, cv_path: str = None) -> None:
+    """
+    Ejecuta el juez LLM-as-a-Judge para detectar alucinaciones en el CV.
+
+    Args:
+        job_path: Ruta al archivo TXT de la descripción del trabajo.
+        profile_path: Ruta al YAML del perfil del estudiante.
+        cv_path: Ruta opcional al CV generado para auditar.
+    """
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "services"))
+    from services.robustness_judge import RobustnessJudgeService
+
+    service = RobustnessJudgeService()
+    service.run_validation(
+        profile_path=profile_path,
+        jd_path=job_path,
+        generated_cv_path=cv_path,
+        output_path="output/robustness_report.json",
+    )
 
 def main() -> None:
     """
@@ -74,7 +129,17 @@ def main() -> None:
     
     # 1. Analizar argumentos de consola
     args = parse_arguments()
-    
+
+    # ── Rama: features del taller (mock-interview / robustness) ─────────
+    if args.mock_interview:
+        run_mock_interview(args.job, args.profile)
+        return
+
+    if args.robustness:
+        run_robustness(args.job, args.profile, args.cv)
+        return
+    # ────────────────────────────────────────────────────────────────────
+
     # 2. Cargar perfil de ingeniero junior
     print(f"[INFO] Cargando perfil del ingeniero junior desde: '{args.profile}'...")
     profile = load_profile(args.profile)

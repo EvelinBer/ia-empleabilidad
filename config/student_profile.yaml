@@ -30,7 +30,7 @@ skills:
 education:
   - institution: "Universidad Francisco de Paula Santander (UFPS)"
     degree: "Ingeniería de Sistemas"
-    start_date: "2021-08"
+    start_date: "2022-02"
     end_date: "2026-12"
     achievements:
       - "Próxima a graduarse en 2026."
@@ -38,8 +38,8 @@ education:
 experiences:
   - company: "Pragma S.A."
     role: "Practicante Backend Developer"
-    start_date: "2025-01"
-    end_date: "2025-06"
+    start_date: "2026-02"
+    end_date: "2026-08"
     achievements:
       - "Desarrollé endpoints REST aplicando arquitectura hexagonal y principios SOLID, garantizando un código modular y mantenible."
       - "Implementé soluciones con Spring Boot y WebFlux en entornos reactivos, integrando servicios de AWS."

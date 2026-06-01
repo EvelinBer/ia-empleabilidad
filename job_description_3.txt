@@ -1,0 +1,55 @@
+Junior Java Engineer
+
+Ubicación: Medellín, Antioquia, Colombia (presencial / jornada completa)
+Compañía: N-iX (cliente: plataforma de activos digitales regulada con sede en EE.UU.)
+
+Sobre la empresa:
+N-iX es una empresa global de desarrollo de software con más de dos décadas de
+experiencia, asociándose con empresas tecnológicas, corporaciones y startups para
+entregar soluciones de software de alta calidad. El cliente final es una plataforma
+regulada de trading de activos digitales (criptomonedas), que actúa como puente entre
+las finanzas tradicionales y el ecosistema Web3.
+
+Sobre el rol:
+Formarás parte del equipo de Ingeniería y reportarás al Manager de Ingeniería. Apoyarás
+el desarrollo de servicios backend y APIs que alimentan los productos del cliente,
+trabajando bajo la guía de ingenieros experimentados y ganando experiencia práctica en
+sistemas reales, escalabilidad y seguridad.
+
+Responsabilidades clave:
+- Apoyar el desarrollo de servicios backend y APIs bajo supervisión de ingenieros senior.
+- Escribir código limpio, mantenible y bien documentado siguiendo los estándares del equipo.
+- Depurar, probar y resolver problemas en sistemas y servicios backend.
+- Contribuir en tareas y componentes dentro de proyectos más grandes.
+- Colaborar con equipos de Frontend, Product y DevOps.
+- Participar en revisiones de código y aplicar feedback para mejorar habilidades técnicas.
+- Escribir pruebas unitarias y validar funcionalidades.
+- Documentar procesos técnicos y trabajo de desarrollo.
+
+Requisitos:
+- Título universitario en Ciencias de la Computación o campo relacionado (cursando también aplica).
+- Conocimiento sólido de Java, con al menos 0.5 años de experiencia práctica.
+- Experiencia construyendo y consumiendo APIs RESTful (HTTP, JSON, manejo de errores).
+- Conocimiento de bases de datos: SQL real (SELECT, JOIN, WHERE, GROUP BY) o uso de ORM.
+- Comprensión de estructuras de datos y algoritmos (arrays, hash maps, árboles, Big-O básico).
+- Manejo de Git en equipo: branching, pull requests, code review, resolución de conflictos.
+- Experiencia escribiendo pruebas unitarias (JUnit o equivalente) e integración en CI.
+- Capacidad de describir código enviado a producción: qué construyó, cómo fue revisado y probado.
+- Interés genuino en criptomonedas, blockchain o Web3.
+- Inglés nivel Upper-Intermediate o superior (comunicación diaria y code reviews).
+
+Tecnologías y herramientas valoradas (bonus):
+- Linux / línea de comandos
+- Docker
+- Colas de mensajes: Kafka, RabbitMQ
+- Plataformas cloud: AWS, GCP
+- Portafolio público en GitHub
+- Participación en hackathons o contribuciones open-source
+
+Tecnologías requeridas:
+- Java
+- APIs RESTful
+- SQL / bases de datos relacionales
+- Git (trabajo en equipo)
+- Pruebas unitarias (JUnit)
+- Estructuras de datos y algoritmos
