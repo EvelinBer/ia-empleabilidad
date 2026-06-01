@@ -1,59 +1,48 @@
-# Perfil base del ingeniero junior. 
-# Completa tus datos reales en este archivo. El optimizador de CV adaptará esta información
-# a las necesidades de la oferta laboral seleccionada sin añadir experiencia ficticia.
-
 personal_info:
-  full_name: "Alejandro Silva Torres"
-  email: "alejandro.silva@ufps.edu.co"
-  phone: "+57 312 345 6789"
+  full_name: "Evelin Zharit Bermudez Guerrero"
+  email: "evelinzbg@gmail.com"
+  phone: "+57 314 302 0530"
   location: "Cúcuta, Colombia"
-  linkedin: "https://linkedin.com/in/alesilvatorres"
-  github: "https://github.com/alesilvatorres"
+  linkedin: "https://www.linkedin.com/in/evelin-bermudez-83a265204/"
+  github: "https://github.com/EvelinBer"
 
 professional_summary: >
-  Ingeniero de Sistemas Junior con fuerte interés en el desarrollo de software,
-  sistemas distribuidos y machine learning. Experiencia práctica a través de proyectos académicos robustos y
-  una pasantía en desarrollo de backend. Apasionado por resolver problemas complejos y escribir código limpio.
+  Ingeniera de Sistemas Junior con experiencia práctica en desarrollo backend,
+  arquitectura hexagonal y principios SOLID. Pasantía en entorno productivo real
+  con Spring Boot, WebFlux y servicios AWS. Orientada a escribir código limpio,
+  bien documentado y escalable. Con interés en sistemas distribuidos y el
+  desarrollo de soluciones con agentes de inteligencia artificial.
 
 skills:
-  - "Python"
-  - "C++"
-  - "JavaScript"
-  - "SQL (PostgreSQL)"
+  - "Java"
+  - "Spring Boot"
+  - "WebFlux"
+  - "SQL"
+  - "AWS Services"
   - "Git y GitHub"
-  - "FastAPI"
-  - "React"
-  - "Docker"
+  - "Arquitectura Hexagonal"
+  - "Principios SOLID"
+  - "Agentes de IA"
   - "Metodologías Ágiles (Scrum)"
+  - "Documentación técnica"
   - "Desarrollo de API REST"
-  - "Resolución de problemas técnicos"
 
 education:
   - institution: "Universidad Francisco de Paula Santander (UFPS)"
     degree: "Ingeniería de Sistemas"
-    start_date: "2022-08"
-    end_date: "2026-06"
+    start_date: "2021-08"
+    end_date: "2026-12"
     achievements:
-      - "Promedio general sobresaliente: 9.2/10.0"
-      - "Proyecto de fin de carrera: Diseñé e implementé un microservicio de análisis predictivo de tráfico usando Python y FastAPI."
-      - "Miembro activo del Club de Programación Competitiva de la UFPS."
+      - "Próxima a graduarse en 2026."
 
 experiences:
-  - company: "SoftTech Solutions"
-    role: "Pasante de Desarrollo de Software"
-    start_date: "2025-06"
-    end_date: "2025-12"
-    achievements:
-      - "Colaboré en la migración de un sistema monolítico heredado a microservicios utilizando Python y Docker, mejorando la modularidad del código."
-      - "Optimicé consultas SQL complejas en la base de datos PostgreSQL de desarrollo, reduciendo los tiempos de respuesta de la API en un 15%."
-      - "Implementé pruebas unitarias automatizadas con Pytest logrando un 85% de cobertura de código para los módulos críticos de autenticación."
-      - "Participé activamente en reuniones de Scrum diarias y en la estimación de historias de usuario con el equipo de desarrollo."
-
-  - company: "Facultad de Ingeniería, UFPS"
-    role: "Ayudante de Profesor (Programación Orientada a Objetos)"
-    start_date: "2024-08"
+  - company: "Pragma S.A."
+    role: "Practicante Backend Developer"
+    start_date: "2025-01"
     end_date: "2025-06"
     achievements:
-      - "Apoyé a un grupo de 40 estudiantes semanales en la asimilación de conceptos avanzados de POO, estructuras de datos y buenas prácticas de diseño de software en C++ y Java."
-      - "Diseñé y califiqué 6 prácticas de laboratorio que modelaban problemas de software del mundo real."
-      - "Brindé asesorías personalizadas de depuración y lógica, ayudando a reducir la tasa de reprobación en un 10% respecto a periodos previos."
+      - "Desarrollé endpoints REST aplicando arquitectura hexagonal y principios SOLID, garantizando un código modular y mantenible."
+      - "Implementé soluciones con Spring Boot y WebFlux en entornos reactivos, integrando servicios de AWS."
+      - "Participé en el diseño e integración de agentes de inteligencia artificial dentro del backend del sistema."
+      - "Optimicé código existente mejorando la calidad y el rendimiento de los módulos a cargo."
+      - "Realicé documentación técnica detallada de los módulos desarrollados, facilitando el mantenimiento del equipo."
